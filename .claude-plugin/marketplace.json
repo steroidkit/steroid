@@ -1,0 +1,11 @@
+{
+  "name": "steroid",
+  "description": "Local-first cross-agent recall for coding agents.",
+  "owner": {
+    "name": "Steroid",
+    "url": "https://steroidkit.com"
+  },
+  "plugins": [
+    { "name": "steroid", "source": "./" }
+  ]
+}

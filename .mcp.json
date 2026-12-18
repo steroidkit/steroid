@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "steroid": {
+      "command": "steroid",
+      "args": ["mcp-server"]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "steroid",
+  "displayName": "Steroid",
+  "version": "0.4.5",
+  "description": "Local-first cross-agent recall for coding agents: Claude Code, Codex, Cursor, Copilot CLI and OpenCode share one memory of your past conversations.",
+  "author": {
+    "name": "Steroid",
+    "url": "https://steroidkit.com"
+  },
+  "homepage": "https://steroidkit.com",
+  "repository": "https://github.com/steroidkit/steroid",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "mcp",
+    "coding-agents",
+    "ai-agents",
+    "agent-memory",
+    "developer-tools",
+    "cli"
+  ]
+}
