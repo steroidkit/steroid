@@ -61,6 +61,9 @@ skills it installs in your agents; turn that off with
 - **Installers are unsigned.** The binaries aren't code-signed or notarized,
   so macOS Gatekeeper and Windows SmartScreen will warn on first run.
 - **Apple Silicon only on Mac.** The installer refuses Intel Macs.
+- **Linux x86_64 needs an AVX2-class CPU** (roughly 2013 or newer); it does
+  not run under Rosetta or default QEMU emulation, or on cloud VMs that hide
+  AVX2.
 - **Download size:** the CLI binary itself is about 45 MB (46.6 MB on macOS
   arm64, 44.4 MB on Windows x86_64). Recall's on-device ranking models are a
   separate, optional one-time download, fetched automatically in the
