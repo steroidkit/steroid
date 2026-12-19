@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This license covers only the contents of this repository: the plugin
-manifest, marketplace listing, MCP client configuration and skill
-instructions in `skills/`. It does not cover the Steroid CLI engine itself,
-which is closed-source and distributed separately as a compiled binary under
-its own terms — see https://steroidkit.com.
